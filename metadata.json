@@ -1,0 +1,6 @@
+{
+  "name": "Dr. Priyanka's Dental World",
+  "description": "Premium production-quality website for Dr. Priyanka's Dental World in Haridwar, Uttarakhand.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
